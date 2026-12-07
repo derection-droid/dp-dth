@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DP—DTH Living Records</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<meta name="description" content="DP—DTH Living Records: a curated archive of student design writing — design manifestos, project reflections and Design Theory and History (DTH) essays from BA (Hons) Design Practice at NAFA, University of the Arts Singapore.">
+<meta name="keywords" content="design writing, design manifesto, design reflection, critical design writing, design theory and history, DTH, design practice, BA (Hons) Design Practice, NAFA, University of the Arts Singapore, UAS, Singapore design students, design education, student essays, spatial design, service design, experiential design, design research, design archive, design zine">
+<meta name="author" content="BA (Hons) Design Practice, NAFA-UAS">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dp-dth.art/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DP—DTH Living Records">
+<meta property="og:title" content="DP—DTH Living Records · Student design writing from NAFA">
+<meta property="og:description" content="Design manifestos, studio reflections and research essays by BA (Hons) Design Practice students at NAFA, University of the Arts Singapore.">
+<meta property="og:url" content="https://dp-dth.art/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DP—DTH Living Records">
+<meta name="twitter:description" content="A curated archive of critical design writing from BA (Hons) Design Practice, NAFA-UAS.">
+<style>
+/* VOICE: a photocopied student zine — raw, greyscale, hand-assembled, still careful to read.
+   IDEA: the library card catalogue: every essay is an index card, the archive is a drawer of them.
+   PICTURE: featured pieces as taped, photocopied index cards on a black halftone spread.
+   COLOUR and TYPE: greyscale only — toner black, xerox grey, paper; Anton headlines, Special Elite typewriter labels, Newsreader text.
+   LAYOUT: blue band with featured cards, then the full catalogue with search and filters, reader drawer on the side. */
+:root{color-scheme:light dark;--bg:light-dark(#ecebe7,#141414);--ink:light-dark(#111111,#e8e7e3);--mute:light-dark(#555555,#a09f9b);--line:light-dark(#bdbcb7,#3a3a3a);--blue:var(--ink);--solid:light-dark(#111111,#e8e7e3);--onsolid:light-dark(#f4f3ef,#111111);--paper:light-dark(#f6f5f1,#1d1d1d);--rule:light-dark(#d6d5d0,#2e2e2e);--acc:var(--ink);--soft:light-dark(#e2e1dc,#1b1b1b);--grain:.22}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h1,.zh{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+.tw{font-family:"Special Elite","Courier New",monospace}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.solid{background:var(--solid)!important;color:var(--onsolid)!important;border-color:var(--solid)!important}
+.btn{border-radius:2px!important;border:1.5px solid var(--ink)!important}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button,input,select,textarea{font:inherit;color:inherit}
+.btn{min-height:44px;padding:0 18px;background:var(--paper);cursor:pointer;font-family:"Special Elite","Courier New",monospace;font-size:15px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.mark{font-family:Anton,Impact,sans-serif;font-size:26px;text-decoration:none;white-space:nowrap;text-transform:uppercase}
+.mark b{font-weight:400}.mark span{font-family:"Special Elite",monospace;text-transform:none}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{text-decoration:none;padding:10px 12px;color:var(--mute);font-family:"Special Elite",monospace}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+#curBtn{display:none;background:var(--solid);color:var(--onsolid)}
+</style>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#">DP<b>—</b>DTH <span style="color:var(--mute);font-size:16px">Living Records</span></a>
+  <nav class="nav" aria-label="Sections"><a href="#index">Index</a><a href="#modes">Modes</a><a href="#about">About BADP</a></nav>
+</div></header>
+
+<style>
+.hero{--grain:.3;background:radial-gradient(circle,#3b3b3b 1.1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(160deg,#1c1c1c,#0b0b0b);color:#f1f0ec;border-bottom:3px solid #000}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,64px)}.hero h1 mark{display:inline-block;background:#f1f0ec;color:#0b0b0b;padding:.06em .14em 0;margin-bottom:.14em;transform:rotate(-1deg)}
+.hero .lead{max-width:34em;color:#d4d3cf;margin:20px 0 0;background:#0b0b0b;padding:10px 12px;border-left:3px solid #f1f0ec}
+.hero .meta{margin-top:20px;font-size:14px;color:#bdbcb8;font-family:"Special Elite",monospace}
+.deck{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 18px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(440px,86%);scroll-snap-align:start;background:var(--paper);color:var(--ink);border-radius:1px;transform:rotate(-1.1deg);margin:14px 6px;padding:26px 26px 22px;min-height:330px;display:flex;flex-direction:column;
+  background-image:linear-gradient(var(--paper) 62px,transparent 62px),repeating-linear-gradient(var(--paper) 0 31px,var(--rule) 31px 32px);
+  box-shadow:4px 5px 0 #000;position:relative;text-decoration:none;filter:contrast(1.05)}
+.card:nth-child(even){transform:rotate(1deg)}
+.card::after{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(-3deg);background:rgba(225,224,218,.78);box-shadow:0 1px 2px rgba(0,0,0,.35)}
+.card::before{content:"";position:absolute;left:44px;top:0;bottom:0;border-left:1px solid var(--line)}
+.card .no{font-size:13px;color:var(--mute);padding-left:30px;font-family:"Special Elite",monospace}
+.card h3{font-size:clamp(24px,2.4vw,30px);margin:22px 0 10px;padding-left:30px}
+.card .by{padding-left:30px;color:var(--mute);font-size:15px}
+.card .sum{padding-left:30px;margin:14px 0 0;font-size:15px;line-height:2.13;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card .foot{margin-top:auto;padding:16px 0 0 30px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.stamp{display:inline-block;border:2px solid var(--ink);color:var(--ink);border-radius:0;padding:1px 8px;font-size:13px;font-family:"Special Elite",monospace;text-transform:uppercase;letter-spacing:.04em;transform:rotate(-3deg);white-space:nowrap}
+.card .go{font-family:"Special Elite",monospace;text-decoration:underline;text-underline-offset:3px}
+.deckbar{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:6px}
+.deckbar .btn{background:transparent;color:#f1f0ec;border-color:#f1f0ec!important;width:44px;padding:0}
+.note{font-size:14px;color:#d4d3cf;max-width:32em;font-family:"Special Elite",monospace}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" aria-labelledby="hTitle"><div class="wrap">
+  <div>
+    <h1 id="hTitle"><mark>Living Records:</mark> critical design writing from BA (Hons) Design Practice</h1>
+    <div class="meta" id="heroMeta">Select any card to read, respond and share.</div>
+    <noscript><p>This archive needs JavaScript to load the writings.</p></noscript>
+  </div>
+  <div>
+    <div class="deck" id="deck" tabindex="0" aria-label="Featured writings"></div>
+    <div class="deckbar"><div class="note" id="curNote"></div><div style="display:flex;gap:8px"><button class="btn" id="prev" aria-label="Previous featured">←</button><button class="btn" id="next" aria-label="Next featured">→</button></div></div>
+  </div>
+</div></section>
+
+<style>
+.ix h2,.modes h2,.about h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,4vw,48px)}
+.ixhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.ctrl input[type=search]{flex:1 1 260px;min-height:44px;font-size:16px;padding:0 14px;border:1.5px solid var(--ink);border-radius:0;background:var(--paper);font-family:"Special Elite",monospace}
+.ctrl select{min-height:44px;padding:0 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--paper);font-size:16px;font-family:"Special Elite",monospace}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:40px;padding:0 14px;border-radius:0;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-family:"Special Elite",monospace;font-size:15px}
+.chip[aria-pressed=true]{background:var(--solid);color:var(--onsolid)}
+.rows{list-style:none;margin:18px 0 0;padding:0;border-top:4px double var(--ink)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) 150px 110px 90px;gap:16px;align-items:baseline;padding:18px 4px;border-bottom:1px dashed var(--line);cursor:pointer;text-decoration:none}
+.row:hover{background:var(--solid);color:var(--onsolid)}.row:hover .n,.row:hover .au,.row:hover .md,.row:hover .dt,.row:hover .wc,.row:hover .fx{color:var(--onsolid)}
+.row .n{color:var(--mute);font-family:Anton,Impact,sans-serif;font-size:22px}
+.row h3{font-size:22px}
+.row .au{color:var(--mute);font-size:15px;margin-top:4px}
+.row .md,.row .dt,.row .wc{font-size:14px;color:var(--mute);white-space:nowrap;font-family:"Special Elite",monospace}
+.row .wc{text-align:right}
+.row .fx{font-size:12px;margin-left:10px;white-space:nowrap;font-family:"Special Elite",monospace;border:1.5px solid currentColor;padding:0 6px;vertical-align:3px}
+.empty{padding:40px 0;color:var(--mute)}
+@media(max-width:760px){.row{grid-template-columns:34px minmax(0,1fr)}.row .md,.row .dt,.row .wc{grid-column:2;display:inline}.row .side{grid-column:2;display:flex;gap:12px;flex-wrap:wrap}}
+</style>
+<section class="band ix" id="index" aria-labelledby="ixT"><div class="wrap">
+  <div class="ixhead"><h2 id="ixT">The index</h2><span id="count" style="color:var(--mute)"></span></div>
+  <div class="ctrl">
+    <input type="search" id="q" placeholder="Search titles, authors, ideas…" aria-label="Search writings">
+    <select id="yr" aria-label="Year"><option value="">All years</option></select>
+    <select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option></select>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Mode"></div>
+  <ol class="rows" id="rows"></ol>
+</div></section>
+
+<style>
+.modes{background:var(--soft);border-block:3px solid var(--ink)}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:26px}
+.mgrid>div{background:var(--paper);padding:22px;box-shadow:4px 4px 0 var(--ink);border:1.5px solid var(--ink)}.mgrid h3{font-size:26px;margin:14px 0 8px}
+.mgrid p{margin:0;color:var(--mute)}
+.mgrid button{margin-top:14px}
+@media(max-width:820px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band modes" id="modes" aria-labelledby="mT"><div class="wrap">
+  <h2 id="mT">Two modes of writing, one bridge to theory</h2>
+  <div class="mgrid">
+    <div><span class="stamp">Manifesto</span><h3>Design Manifesto</h3><p>A position paper. The student states a design philosophy — what they value, what they refuse, and what they want their work to do in the world.</p><button class="btn" data-mode="Manifesto">Read manifestos</button></div>
+    <div><span class="stamp">Reflection</span><h3>Project-Specific Reflection</h3><p>A close look back at one studio project: the decisions made, the values behind them, and what the making revealed. Often personal, sometimes poem, dialogue or vignette.</p><button class="btn" data-mode="Reflection">Read reflections</button></div>
+    <div><span class="stamp">Research essay</span><h3>Design Theory and History</h3><p>Shorter argued essays that test an observation with surveys, site studies and sources, so that studio intuition meets the evidence of Design Theory and History (DTH).</p><button class="btn" data-mode="Research essay">Read research essays</button></div>
+  </div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:40em}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:3px solid var(--ink);color:var(--mute);font-size:14px;font-family:"Special Elite",monospace}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="band about" id="about" aria-labelledby="aT"><div class="wrap">
+  <h2 id="aT">About BA (Hons) Design Practice</h2>
+  <div>
+    <p>BA (Hons) Design Practice at NAFA, University of the Arts Singapore, is an interdisciplinary, project-led degree. It shapes multi-disciplinary designers who use service design and pair creative making with critical research.</p>
+    <p>Living Records is where that research becomes visible: selected writing from each cohort, kept together so that students can read each other, respond, and see how the conversation develops year on year.</p>
+    <p class="tw" style="font-size:14px;color:var(--mute);border-top:1px dashed var(--line);padding-top:12px">Topics in this archive: design manifesto · project reflection · design theory and history · craft and making · public space · void deck and community · sustainability and material · use versus intent · memory and objects · fashion and workwear · attention and digital wellbeing · Singapore design education</p>
+    <p><a href="https://www.nafa.edu.sg/courses/degree/ba-hons-design-practice">Programme page at nafa.edu.sg</a> · <a href="https://dp-dth.art">Original archive at dp-dth.art</a></p>
+  </div>
+</div></section>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>© 2026 DP—DTH.ART · BA (Hons) Design Practice, NAFA-UAS</span><span>Writings remain the work of their authors.</span></div></footer>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgba(8,10,30,.45);z-index:40;display:none}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--bg);z-index:41;overflow-y:auto;transform:translateX(100%);transition:transform .28s ease;box-shadow:-20px 0 50px -20px rgba(0,0,0,.4)}
+.open .scrim{display:block}.open .drawer.on{transform:none}
+.dh{position:sticky;top:0;background:var(--bg);border-bottom:3px solid var(--ink)!important;display:flex;gap:8px;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--line);z-index:2;flex-wrap:wrap}
+.dh .act{display:flex;gap:8px;flex-wrap:wrap}
+.db{padding:clamp(20px,4vw,44px)}
+.db h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,50px);line-height:1;margin:16px 0 12px}
+.db .by{color:var(--mute);font-family:"Special Elite",monospace}
+.lede{font-family:Newsreader,serif;font-size:20px;line-height:1.5;margin:24px 0;padding-left:18px;border-left:6px solid var(--ink);font-style:italic}
+.body p{margin:0 0 1em;max-width:38em;font-family:Newsreader,serif;font-size:19px;line-height:1.65}
+.secs{margin:18px 0;padding:0 0 0 20px;color:var(--mute)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.tags span{font-size:13px;padding:3px 10px;border:1px solid var(--ink);font-family:"Special Elite",monospace}
+.orig{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--solid);color:var(--onsolid);font-family:"Special Elite",monospace;text-decoration:none;font-weight:600;margin:8px 0}
+.resp{margin-top:36px;border-top:4px double var(--ink);padding-top:18px}
+.resp h3{font-size:24px}
+.ri{padding:14px 0;border-bottom:1px dashed var(--line)}
+.ri .who{font-size:14px;font-family:"Special Elite",monospace}.ri .when{color:var(--mute);font-size:13px;margin-left:6px}
+.ri p{margin:6px 0 0;white-space:pre-wrap}
+.resp textarea,.form input,.form select,.form textarea{width:100%;font-size:16px;padding:10px 12px;border:1.5px solid var(--ink);border-radius:0;background:var(--paper)}
+.resp textarea{min-height:110px;margin-top:14px}
+.hint{font-size:13px;color:var(--mute);margin:6px 0;font-family:"Special Elite",monospace}
+.form label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.form .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.form textarea{min-height:120px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--solid);color:var(--onsolid);padding:10px 18px;font-family:"Special Elite",monospace;z-index:60;display:none;font-size:14px}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="reader" role="dialog" aria-modal="true" aria-label="Reader"></aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ===== Settings you may edit ===================================================
+   GISCUS (optional cohort responses). Leave repo empty to switch responses off.
+   Fill these from https://giscus.app after enabling Discussions on your repo. */
+const GISCUS = { repo: "", repoId: "", category: "", categoryId: "" };
+/* ============================================================================ */
+const MODES=["All","Manifesto","Reflection","Research essay"];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>{const [y,m,dd]=String(d).split("-").map(Number);if(!y)return"";return new Date(y,(m||1)-1,dd||1).toLocaleDateString("en-SG",{day:"numeric",month:"short",year:"numeric"})};
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const localPath=u=>/^[\w\-./]+$/.test(u||"")&&!u.includes("..")?u:"";
+let W=[], site={featured:[],note:""}, mode="All", activeId=null; const textCache={};
+
+function all(){return W.filter(w=>!w.hidden&&w.title)}
+function featured(){const by=new Map(all().map(w=>[w.id,w]));const f=(site.featured||[]).map(id=>by.get(id)).filter(Boolean);return f.length?f:all().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3)}
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.display="none",2600)}
+
+function renderHero(){
+  const f=featured(),ws=all();
+  $("#deck").innerHTML=f.map((w,i)=>`<a class="card" href="#w-${esc(w.id)}"><div class="no">Featured ${i+1} of ${f.length} · ${esc(fmt(w.date))}</div><h3>${esc(w.title)}</h3><div class="by">${esc(w.author)} · ${esc(w.form||w.mode)}</div><p class="sum">${esc(w.summary)}</p><div class="foot"><span class="stamp">${esc(w.mode)}</span><span class="go">Read →</span></div></a>`).join("");
+  const yrs=[...new Set(ws.map(w=>String(w.date).slice(0,4)))].sort();
+  $("#heroMeta").textContent="Select any card to read, respond and share.";
+  $("#curNote").textContent=site.note||"";
+}
+function renderIndex(){
+  const q=$("#q").value.trim().toLowerCase(),yr=$("#yr").value,so=$("#sort").value,fs=new Set(site.featured||[]);
+  let ws=all().filter(w=>(mode==="All"||w.mode===mode)&&(!yr||String(w.date).startsWith(yr))&&(!q||[w.title,w.author,w.summary,w.form,(w.tags||[]).join(" ")].join(" ").toLowerCase().includes(q)));
+  ws.sort(so==="az"?(a,b)=>a.title.localeCompare(b.title):so==="old"?(a,b)=>a.date.localeCompare(b.date):(a,b)=>b.date.localeCompare(a.date));
+  $("#count").textContent=`${ws.length} shown`;
+  $("#rows").innerHTML=ws.length?ws.map((w,i)=>`<li><a class="row" href="#w-${esc(w.id)}"><span class="n">${String(i+1).padStart(2,"0")}</span><div><h3>${esc(w.title)}${fs.has(w.id)?'<span class="fx">Featured</span>':""}</h3><div class="au">${esc(w.author)}</div></div><span class="side md">${esc(w.mode)}</span><span class="side dt">${esc(fmt(w.date))}</span><span class="side wc">${w.words?"~"+esc(w.words)+" words":""}</span></a></li>`).join(""):`<li class="empty">Nothing matches that search yet. Try another word or clear the filters.</li>`;
+  $("#chips").innerHTML=MODES.map(m=>`<button class="chip" type="button" data-m="${esc(m)}" aria-pressed="${m===mode}">${esc(m)}</button>`).join("");
+  const sel=$("#yr"),v=sel.value,yrs=[...new Set(all().map(w=>String(w.date).slice(0,4)))].sort().reverse();
+  sel.innerHTML=`<option value="">All years</option>`+yrs.map(y=>`<option ${y===v?"selected":""}>${esc(y)}</option>`).join("");
+}
+/* Small Markdown reader for texts/*.md: headings, quotes, lists, images, bold/italic, links, line breaks for poems */
+function inline(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*(?!\s)(.+?)\*/g,"$1<em>$2</em>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2">$1</a>')}
+function md(src){
+  return String(src).replace(/\r/g,"").split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
+    let m;
+    if(m=b.match(/^(#{1,3})\s+(.*)$/))return `<h${m[1].length+2} class="zh" style="font-size:${[30,24,20][m[1].length-1]}px;margin:1.4em 0 .5em">${inline(m[2])}</h${m[1].length+2}>`;
+    if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure style="margin:1.4em 0"><img src="${esc(u)}" alt="${esc(m[1])}" style="max-width:100%;filter:grayscale(1) contrast(1.1);border:1.5px solid var(--ink)"><figcaption class="hint">${esc(m[1])}</figcaption></figure>`:""}
+    if(/^>\s?/.test(b))return `<blockquote class="lede" style="margin:1.2em 0">${b.split("\n").map(l=>inline(l.replace(/^>\s?/,""))).join("<br>")}</blockquote>`;
+    if(/^[-*]\s/.test(b))return `<ul>${b.split("\n").map(l=>`<li>${inline(l.replace(/^[-*]\s/,""))}</li>`).join("")}</ul>`;
+    if(/^---+$/.test(b))return `<hr style="border:0;border-top:1px dashed var(--line);margin:2em 0">`;
+    return `<p>${b.split("\n").map(inline).join("<br>")}</p>`;
+  }).join("");
+}
+async function loadText(w){
+  const p=localPath(w.text);if(!p)return "";
+  if(textCache[p]!=null)return textCache[p];
+  try{const r=await fetch(p,{cache:"no-cache"});textCache[p]=r.ok?await r.text():"";}catch(e){textCache[p]=""}
+  return textCache[p];
+}
+async function renderReader(){
+  const w=all().find(x=>x.id===activeId),el=$("#reader");
+  if(!w){closeAll();return}
+  const url=safeUrl(w.original);
+  el.innerHTML=`<div class="dh"><button class="btn" data-close>← Back to index</button><div class="act"><button class="btn" id="share">Copy share link</button></div></div>
+  <article class="db"><span class="stamp">${esc(w.mode)}</span><h2>${esc(w.title)}</h2><div class="by">${esc(w.author)} · ${esc(fmt(w.date))}${w.form?" · "+esc(w.form):""}${w.words?" · ~"+esc(w.words)+" words":""}</div>
+  <div class="lede">${esc(w.summary)}</div>
+  <div class="body" id="fullText">${w.text?'<p class="hint">Loading the full text…</p>':""}</div>
+  ${(w.sections||[]).length&&!w.text?`<div class="hint">Structure</div><ol class="secs">${w.sections.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:""}
+  ${url?`<a class="orig" href="${esc(url)}">${w.text?"View original post":"Read the full piece"} ↗</a>`:""}
+  ${(w.tags||[]).length?`<div class="tags">${w.tags.map(g=>`<span>${esc(g)}</span>`).join("")}</div>`:""}
+  ${GISCUS.repo?`<div class="resp"><h3>Cohort responses</h3><div class="hint">Sign in with GitHub to respond. Be generous, be specific.</div><div id="gc"></div></div>`:""}
+  </article>`;
+  const id=w.id;
+  if(w.text){const t=await loadText(w);if(activeId!==id)return;$("#fullText").innerHTML=t?md(t):`<p class="hint">The full text file (${esc(w.text)}) could not be found.</p>`}
+  if(GISCUS.repo){const s=document.createElement("script");s.src="https://giscus.app/client.js";s.async=true;s.crossOrigin="anonymous";
+    Object.entries({"data-repo":GISCUS.repo,"data-repo-id":GISCUS.repoId,"data-category":GISCUS.category,"data-category-id":GISCUS.categoryId,"data-mapping":"specific","data-term":"writing:"+id,"data-strict":"1","data-reactions-enabled":"1","data-input-position":"top","data-theme":"noborder_gray","data-lang":"en","data-loading":"lazy"}).forEach(([k,v])=>s.setAttribute(k,v));
+    const g=$("#gc");if(g)g.appendChild(s)}
+}
+function openDrawer(){document.body.classList.add("open");$("#reader").classList.add("on")}
+function closeAll(){document.body.classList.remove("open");$("#reader").classList.remove("on");activeId=null;if(location.hash.startsWith("#w-"))history.replaceState(null,"",location.pathname+location.search+"#index")}
+function route(){const h=location.hash;if(h.startsWith("#w-")){activeId=decodeURIComponent(h.slice(3));openDrawer();renderReader();$("#reader").scrollTop=0;const w=all().find(x=>x.id===activeId);document.title=w?w.title+" — DP—DTH Living Records":"DP—DTH Living Records"}else{document.title="DP—DTH Living Records";if(activeId){document.body.classList.remove("open");$("#reader").classList.remove("on");activeId=null}}}
+
+function structuredData(){
+  const ld={"@context":"https://schema.org","@type":"CollectionPage","name":"DP—DTH Living Records","url":location.origin+location.pathname,
+    "mainEntity":{"@type":"ItemList","itemListElement":all().map((w,i)=>({"@type":"ListItem","position":i+1,"item":{"@type":"ScholarlyArticle","headline":w.title,"author":{"@type":"Person","name":w.author},"datePublished":w.date,"genre":w.mode,"url":location.origin+location.pathname+"#w-"+w.id,"keywords":(w.tags||[]).join(", ")}}))}};
+  const s=document.createElement("script");s.type="application/ld+json";s.textContent=JSON.stringify(ld);document.head.appendChild(s);
+}
+
+document.addEventListener("click",async ev=>{
+  const t=ev.target.closest("button,[data-close]");if(!t)return;
+  if(t.matches("[data-close]")){closeAll();return}
+  if(t.dataset.m){mode=t.dataset.m;renderIndex();return}
+  if(t.dataset.mode){mode=t.dataset.mode;renderIndex();$("#index").scrollIntoView();return}
+  if(t.id==="prev"||t.id==="next"){const d=$("#deck"),c=d.querySelector(".card");d.scrollBy({left:(t.id==="next"?1:-1)*((c?c.offsetWidth:300)+18),behavior:"smooth"});return}
+  if(t.id==="share"){const w=all().find(x=>x.id===activeId);const link=location.href.split("#")[0]+"#w-"+activeId;
+    try{await navigator.clipboard.writeText(`${w?w.title+" — "+w.author+"\n":""}${link}`);toast("Link copied — paste it to your cohort.")}catch(e){toast(link)}return}
+});
+$("#scrim").addEventListener("click",closeAll);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("open"))closeAll()});
+$("#deck").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click()});
+["q","yr","sort"].forEach(id=>$("#"+id).addEventListener("input",renderIndex));
+window.addEventListener("hashchange",route);
+
+(async()=>{
+  try{
+    const r=await fetch("writings.json",{cache:"no-cache"});
+    if(!r.ok)throw new Error("writings.json was not found ("+r.status+").");
+    let data;try{data=JSON.parse(await r.text())}catch(e){throw new Error("writings.json has a formatting mistake: "+e.message+". Check for a missing comma or quote near that spot.")}
+    W=(Array.isArray(data.writings)?data.writings:[]).filter(w=>w&&w.id).map(w=>({...w,date:String(w.date||""),mode:w.mode||"Reflection"}));
+    site=data.site||site;
+  }catch(e){$("#heroMeta").textContent=e.message;$("#rows").innerHTML=`<li class="empty">${esc(e.message)}</li>`;return}
+  renderHero();renderIndex();route();structuredData();
+})();
+}
+
+</script>
+</body>
+</html>

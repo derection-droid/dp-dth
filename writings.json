@@ -1,0 +1,273 @@
+{
+  "_how_to": "See README.md. Add a new writing by copying one block in 'writings'. Put full text (optional) in texts/<id>.md and set \"text\": \"texts/<id>.md\".",
+  "site": {
+    "note": "This term: what happens to a design after it leaves the studio.",
+    "featured": [
+      "under-the-gaze",
+      "unfinished-by-design",
+      "clutter-memory",
+      "defence-of-plastic"
+    ]
+  },
+  "writings": [
+    {
+      "id": "under-the-gaze",
+      "title": "Under the Gaze: “Things Made While Being Watched”",
+      "author": "Mohanty Tuhina",
+      "date": "2026-04-06",
+      "mode": "Reflection",
+      "form": "Vignettes",
+      "words": 950,
+      "summary": "Making by hand is cast as quiet resistance to a culture that measures, watches and asks for conformity. Three vignettes grown from a single sketch of an eye over a boardroom table follow someone who keeps crafting — a copper bird, clay bowls, a sketchbook — while pressed to be productive and presentable. Making without an audience in mind, the essay argues, is how we take back our own inner gaze.",
+      "sections": [
+        "I. The Eye",
+        "II. The Mould",
+        "III. The Feed",
+        "These aren’t my stories. But they’re me."
+      ],
+      "tags": [
+        "craft",
+        "surveillance",
+        "making"
+      ],
+      "original": "https://dp-dth.art/2026/04/06/under-the-gaze-things-made-while-being-watched/",
+      "text": ""
+    },
+    {
+      "id": "my-house-downstairs",
+      "title": "My House Downstairs",
+      "author": "Ng Kwok Ching",
+      "date": "2026-05-05",
+      "mode": "Reflection",
+      "form": "Poem",
+      "words": 1150,
+      "summary": "An ode to the HDB void deck, once alive with mahjong, morning exercise and talk, now mostly a corridor between lift and bus stop. The poem argues that community has not vanished but migrated online and changed shape, and imagines the void deck becoming a shared place again for gathering both digital and in person.",
+      "sections": [
+        "Prologue: Our Void Deck Culture",
+        "An ode to our shared spaces"
+      ],
+      "tags": [
+        "void deck",
+        "community",
+        "public space"
+      ],
+      "original": "https://dp-dth.art/2026/05/05/my-house-downstairs/",
+      "text": ""
+    },
+    {
+      "id": "lines",
+      "title": "Lines",
+      "author": "Nurin Insyirah Binte Mohamad Taha",
+      "date": "2026-05-05",
+      "mode": "Reflection",
+      "form": "Essay",
+      "words": 1000,
+      "summary": "Lines are the overlooked building block of almost everything we make and read — garments, objects, letters, faces. Using the measuring tape as its central image, the essay shows how measurement turns a line into purpose, setting limits that also open space for freedom, and ends by reading ‘less’ as clarity rather than emptiness.",
+      "sections": [
+        "How important are lines?",
+        "Are lines underrated?",
+        "What about us?",
+        "The measuring tape",
+        "On its own",
+        "Is less more?"
+      ],
+      "tags": [
+        "fashion",
+        "minimalism",
+        "structure"
+      ],
+      "original": "https://dp-dth.art/2026/05/05/lines/",
+      "text": ""
+    },
+    {
+      "id": "unfinished-by-design",
+      "title": "Unfinished by Design",
+      "author": "Sreshti Pendyala",
+      "date": "2026-05-05",
+      "mode": "Reflection",
+      "form": "Dialogue",
+      "words": 500,
+      "summary": "A designer and a user argue over a communal atrium table that people keep sitting on. Does a design belong to its maker or its users? Moving through a fountain staircase and a garden path worn into a desire line, the piece argues that a design keeps changing after it is ‘finished’, intended or not.",
+      "sections": [
+        "The Table",
+        "The Fountain Staircase",
+        "The Walkway"
+      ],
+      "tags": [
+        "use vs intent",
+        "architecture",
+        "desire paths"
+      ],
+      "original": "https://dp-dth.art/2026/05/05/elementor-498/",
+      "text": ""
+    },
+    {
+      "id": "clutter-memory",
+      "title": "What You Call Clutter, I Call Memory",
+      "author": "Stefani Kyla Adams",
+      "date": "2026-04-29",
+      "mode": "Reflection",
+      "form": "Essay",
+      "words": 1150,
+      "summary": "Helping with a hoarding clean-up felt less like clearing junk than sorting a personal archive. The essay pushes back on media that treats hoarding as spectacle or laziness, questions why minimalism is praised while ordinary attachment is judged, and describes a design practice that slows viewers down and swaps judgment for curiosity.",
+      "sections": [
+        "The room",
+        "The clean-up",
+        "Objects as archive",
+        "Hoarding as spectacle",
+        "Minimalism and control",
+        "Practice",
+        "On value"
+      ],
+      "tags": [
+        "objects",
+        "memory",
+        "minimalism"
+      ],
+      "original": "https://dp-dth.art/2026/04/29/what-you-call-clutter-i-call-memory/",
+      "text": ""
+    },
+    {
+      "id": "hands-mind-heart",
+      "title": "The Hands, Mind, and Heart",
+      "author": "Serena Loo Rui En",
+      "date": "2026-04-29",
+      "mode": "Manifesto",
+      "form": "Essay with poem",
+      "words": 1000,
+      "summary": "Starting from a saying attributed to St Francis of Assisi — labourer, craftsman, artist — the author reads the three as overlapping modes rather than a ladder. Projects on ‘chope’ culture and Beauty World Plaza trace her shift from producing, to refining, to questioning meaning, and she argues for integrating all three while naming the framework’s blind spot on collaboration.",
+      "sections": [
+        "Encountering the quote",
+        "Between making and meaning",
+        "Labourer, craftsman, artist",
+        "Application to my practice",
+        "Strengths and limitations",
+        "Towards integration"
+      ],
+      "tags": [
+        "design philosophy",
+        "craft",
+        "practice"
+      ],
+      "original": "https://dp-dth.art/2026/04/29/the-hands-mind-and-heart/",
+      "text": ""
+    },
+    {
+      "id": "for-the-unseen",
+      "title": "For the Unseen",
+      "author": "Dawn Lee Qing Hui",
+      "date": "2025-04-17",
+      "mode": "Reflection",
+      "form": "Essay",
+      "words": 1000,
+      "summary": "A quiet observer of conversations and objects reflects on design that speaks without shouting, and on giving voice as letting the hidden be understood on its own terms. She introduces the Digital Regulatory Authority (DRA), a design that offers users a pause from endless content, and frames overstimulation as our shared difficulty in stopping.",
+      "sections": [
+        "The subway poster",
+        "Giving a voice",
+        "The Digital Regulatory Authority"
+      ],
+      "tags": [
+        "attention",
+        "digital wellbeing",
+        "communication"
+      ],
+      "original": "https://dp-dth.art/2025/04/17/for-the-unseen/",
+      "text": ""
+    },
+    {
+      "id": "defence-of-plastic",
+      "title": "The Defence of Plastic",
+      "author": "Aindaray Khine",
+      "date": "2025-04-17",
+      "mode": "Manifesto",
+      "form": "Courtroom dialogue",
+      "words": 1100,
+      "summary": "Plastic takes the stand. The defence argues the material is not the offender: the designers, marketers and consumers of disposability are. Following one item from a Bloobin to incineration, Semakau landfill and the sea, the piece ends by charging designers to build accountability into their work, because neutrality is also a choice.",
+      "sections": [
+        "The charges",
+        "The hands that shaped it",
+        "Life of a Bloobin item",
+        "Semakau and the sea",
+        "The true offenders",
+        "Design and accountability",
+        "The defence rests"
+      ],
+      "tags": [
+        "sustainability",
+        "material",
+        "responsibility"
+      ],
+      "original": "https://dp-dth.art/2025/04/17/the-defence-of-plastic/",
+      "text": ""
+    },
+    {
+      "id": "new-wave",
+      "title": "New Wave",
+      "author": "Leo Ching Ling",
+      "date": "2024-11-17",
+      "mode": "Research essay",
+      "form": "Research and proposal",
+      "words": 900,
+      "summary": "Gen Z, raised on social media, is more individual and outspoken — and more open to unconventional workwear. Drawing on a survey of 25 Singaporean Gen Zs and interviews with a Gen X media worker, the essay predicts looser dress codes and proposes classic workwear rebuilt with subtle, unexpected details.",
+      "sections": [
+        "Research and proposal",
+        "Argument",
+        "References"
+      ],
+      "tags": [
+        "fashion",
+        "Gen Z",
+        "workplace"
+      ],
+      "original": "https://dp-dth.art/2024/11/17/new-wave/",
+      "text": ""
+    },
+    {
+      "id": "convenience-millennials",
+      "title": "How Convenience has impacted Millennials in their lifestyle, eating habits, and daily functions?",
+      "author": "Lee Hui Ling, Faith",
+      "date": "2024-11-14",
+      "mode": "Research essay",
+      "form": "Research essay",
+      "words": 1200,
+      "summary": "Convenience now steers how Millennials work, eat, socialise and shop, shaped by growing up digital and by pressured schedules. With an observational study of kiosks and bowl shops in Tanjong Pagar and a survey of 19 respondents, the essay weighs that ease against its longer-term costs.",
+      "sections": [
+        "Observational study, Tanjong Pagar",
+        "Survey of 19 Millennials",
+        "References"
+      ],
+      "tags": [
+        "convenience",
+        "food",
+        "consumer behaviour"
+      ],
+      "original": "https://dp-dth.art/2024/11/14/how-convenience-has-impacted-millennials-in-their-lifestyle-eating-habits-and-daily-functions/",
+      "text": ""
+    },
+    {
+      "id": "forgotten-connection",
+      "title": "Can I Re-embrace the “Forgotten” Connection?",
+      "author": "Felicia Rimba",
+      "date": "2024-10-28",
+      "mode": "Reflection",
+      "form": "Essay with poems",
+      "words": 1200,
+      "summary": "Screens bring the distant close and push the nearby away. A school trip into a forest without Wi-Fi, a lunch where every hand reached for a phone, and the legend of the forget-me-not lead the author to a design intent: value presence and real connection over convenience and surface.",
+      "sections": [
+        "Opening poem",
+        "The unnamed ache",
+        "The forest",
+        "The lunch table",
+        "Forget-me-not",
+        "Becoming a designer"
+      ],
+      "tags": [
+        "presence",
+        "connection",
+        "floriography"
+      ],
+      "original": "https://dp-dth.art/2024/10/28/can-i-re-embrace-the-forgotten-connection/",
+      "text": ""
+    }
+  ]
+}
