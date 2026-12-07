@@ -70,7 +70,7 @@ Open `writings.json`, click the pencil (Edit) icon, and add a new block at the t
 1. Open the `texts` folder, then **Add file → Create new file**.
 2. Name it to match the entry's `text` field, e.g. `short-unique-name.md`.
 3. Paste the essay. Formatting rules are in `texts/_TEMPLATE.md`: a blank line between paragraphs, `#` for headings, `>` for quotes, and single line breaks kept for poems.
-4. For figures, upload the images to `images/` and reference them as `![Caption](images/file.jpg)`. They display in greyscale to match the zine look.
+4. For figures, upload the images to `images/<id>/` and reference them as `![Caption](images/<id>/file.jpg)`. They display in greyscale to match the zine look.
 
 ### Step C: feature it (optional)
 At the top of `writings.json`, edit the `site` block:

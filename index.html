@@ -177,6 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .db .by{color:var(--mute);font-family:"Special Elite",monospace}
 .lede{font-family:Newsreader,serif;font-size:20px;line-height:1.5;margin:24px 0;padding-left:18px;border-left:6px solid var(--ink);font-style:italic}
 .body p{margin:0 0 1em;max-width:38em;font-family:Newsreader,serif;font-size:19px;line-height:1.65}
+.body del{opacity:.6}.body a{overflow-wrap:anywhere}.body ul{max-width:38em;font-family:Newsreader,serif;font-size:18px}.body h3,.body h4,.body h5{max-width:38em}
 .secs{margin:18px 0;padding:0 0 0 20px;color:var(--mute)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
 .tags span{font-size:13px;padding:3px 10px;border:1px solid var(--ink);font-family:"Special Elite",monospace}
@@ -235,12 +236,12 @@ function renderIndex(){
   sel.innerHTML=`<option value="">All years</option>`+yrs.map(y=>`<option ${y===v?"selected":""}>${esc(y)}</option>`).join("");
 }
 /* Small Markdown reader for texts/*.md: headings, quotes, lists, images, bold/italic, links, line breaks for poems */
-function inline(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*(?!\s)(.+?)\*/g,"$1<em>$2</em>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2">$1</a>')}
+function inline(t){return esc(t).replace(/~~(.+?)~~/g,"<del>$1</del>").replace(/\*\*\*(.+?)\*\*\*/g,"<strong><em>$1</em></strong>").replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*(?!\s)(.+?)\*/g,"$1<em>$2</em>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2">$1</a>').replace(/(^|[^"'>=])(https:\/\/[^\s<]+[^\s<.,;)])/g,'$1<a href="$2">$2</a>')}
 function md(src){
   return String(src).replace(/\r/g,"").split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
     let m;
     if(m=b.match(/^(#{1,3})\s+(.*)$/))return `<h${m[1].length+2} class="zh" style="font-size:${[30,24,20][m[1].length-1]}px;margin:1.4em 0 .5em">${inline(m[2])}</h${m[1].length+2}>`;
-    if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure style="margin:1.4em 0"><img src="${esc(u)}" alt="${esc(m[1])}" style="max-width:100%;filter:grayscale(1) contrast(1.1);border:1.5px solid var(--ink)"><figcaption class="hint">${esc(m[1])}</figcaption></figure>`:""}
+    if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure style="margin:1.4em 0"><img src="${esc(u)}" alt="${esc(m[1])}" loading="lazy" onerror="this.closest('figure').remove()" style="max-width:100%;filter:grayscale(1) contrast(1.1);border:1.5px solid var(--ink)">${m[1]?`<figcaption class="hint">${esc(m[1])}</figcaption>`:""}</figure>`:""}
     if(/^>\s?/.test(b))return `<blockquote class="lede" style="margin:1.2em 0">${b.split("\n").map(l=>inline(l.replace(/^>\s?/,""))).join("<br>")}</blockquote>`;
     if(/^[-*]\s/.test(b))return `<ul>${b.split("\n").map(l=>`<li>${inline(l.replace(/^[-*]\s/,""))}</li>`).join("")}</ul>`;
     if(/^---+$/.test(b))return `<hr style="border:0;border-top:1px dashed var(--line);margin:2em 0">`;
