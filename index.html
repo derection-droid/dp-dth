@@ -133,18 +133,19 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 <style>
 .modes{background:var(--soft);border-block:3px solid var(--ink)}
-.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:26px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(16px,3vw,40px);margin-top:26px}
 .mgrid>div{background:var(--paper);padding:22px;box-shadow:4px 4px 0 var(--ink);border:1.5px solid var(--ink)}.mgrid h3{font-size:26px;margin:14px 0 8px}
 .mgrid p{margin:0;color:var(--mute)}
-.mgrid button{margin-top:14px}
+.mgrid button{margin-top:14px;white-space:nowrap}
 @media(max-width:820px){.mgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band modes" id="modes" aria-labelledby="mT"><div class="wrap">
-  <h2 id="mT">Two modes of writing, one bridge to theory</h2>
+  <h2 id="mT">Modes of writing</h2>
   <div class="mgrid">
     <div><span class="stamp">Manifesto</span><h3>Design Manifesto</h3><p>A position paper. The student states a design philosophy — what they value, what they refuse, and what they want their work to do in the world.</p><button class="btn" data-mode="Manifesto">Read manifestos</button></div>
     <div><span class="stamp">Reflection</span><h3>Project-Specific Reflection</h3><p>A close look back at one studio project: the decisions made, the values behind them, and what the making revealed. Often personal, sometimes poem, dialogue or vignette.</p><button class="btn" data-mode="Reflection">Read reflections</button></div>
     <div><span class="stamp">Research essay</span><h3>Design Theory and History</h3><p>Shorter argued essays that test an observation with surveys, site studies and sources, so that studio intuition meets the evidence of Design Theory and History (DTH).</p><button class="btn" data-mode="Research essay">Read research essays</button></div>
+    <div><span class="stamp">Trend research</span><h3>Trend Research Report</h3><p>Futures-facing reports that scan signals and drivers through STEEP analysis, horizon scanning and signal triangulation, then forecast how a design context could look by 2050.</p><button class="btn" data-mode="Trend research">Read trend reports</button></div>
   </div>
 </div></section>
 
@@ -206,7 +207,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    Fill these from https://giscus.app after enabling Discussions on your repo. */
 const GISCUS = { repo: "", repoId: "", category: "", categoryId: "" };
 /* ============================================================================ */
-const MODES=["All","Manifesto","Reflection","Research essay"];
+const MODES=["All","Manifesto","Reflection","Research essay","Trend research"];
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>{const [y,m,dd]=String(d).split("-").map(Number);if(!y)return"";return new Date(y,(m||1)-1,dd||1).toLocaleDateString("en-SG",{day:"numeric",month:"short",year:"numeric"})};

@@ -11,6 +11,78 @@
   },
   "writings": [
     {
+      "id": "land-readiness-kalimantan",
+      "title": "When Demand Outgrows the Land: Java’s Land Subsidence and the Conditions for Urban Development in Kalimantan",
+      "author": "Artanti Calistabella Safitri",
+      "date": "2026-10-26",
+      "mode": "Trend research",
+      "form": "Trend research report",
+      "summary": "As Indonesia moves its capital to Nusantara, the report argues that ‘land readiness’ — reading local soil, fire and water conditions, choosing suitable uses and monitoring over time — will increasingly decide where settlements grow toward 2050. Sinking Java, Jakarta’s reclaimed bay, BMKG’s seismic mapping and rubber–soil foundation tests frame a forecast in which some land is protected and some left undeveloped.",
+      "tags": [
+        "land subsidence",
+        "urban planning",
+        "Indonesia",
+        "sustainable technology"
+      ],
+      "text": "texts/land-readiness-kalimantan.md",
+      "original": "",
+      "words": 1580
+    },
+    {
+      "id": "phygital-temple",
+      "title": "Future of Chinese Temple Experiences and Cultural Continuity for Newer Generations in Singapore",
+      "author": "Teoh Zhi Kai",
+      "date": "2026-10-26",
+      "mode": "Trend research",
+      "form": "Trend research report",
+      "summary": "Language policy, 30-year SLA leases and heritage grants are reshaping Singapore’s Chinese temples. From young Taoist priests on social media to blind-box vending machines and VR temple replicas, the report forecasts a 2050 ‘phygital’ temple: an interactive outer zone for young visitors and a quiet, screen-free inner sanctuary.",
+      "tags": [
+        "heritage",
+        "Chinese temples",
+        "Singapore",
+        "cultural continuity"
+      ],
+      "text": "texts/phygital-temple.md",
+      "original": "",
+      "words": 1490
+    },
+    {
+      "id": "sustainability-by-default",
+      "title": "Sustainability by Design, or to Default?",
+      "author": "Cathryn Leow Jia Xin",
+      "date": "2026-10-25",
+      "mode": "Trend research",
+      "form": "Trend research report",
+      "summary": "Cities are locked into resource-intensive growth, and efficiency gains are routinely eaten by rebound effects. Tracing how technology, politics, individual choice, adaptation and inequality reinforce one another, the report forecasts a 2050 of highly optimised but still unsustainable cities — unless innovation is paired with sufficiency, equity and systemic change.",
+      "tags": [
+        "climate",
+        "urban systems",
+        "lock-in",
+        "sufficiency"
+      ],
+      "text": "texts/sustainability-by-default.md",
+      "original": "",
+      "words": 1630
+    },
+    {
+      "id": "mobile-phone-agency",
+      "title": "Evolution of Mobile Phone Design: Balancing Design Innovation and User Agency from 2000 to 2050",
+      "author": "Yu Shihui",
+      "date": "2026-10-20",
+      "mode": "Trend research",
+      "form": "Trend research report",
+      "summary": "From modular Nokias with swappable batteries to glued, sealed slabs and foldables, phone design has steadily removed users’ ability to repair. Weighing e-waste and the EU’s right-to-repair and battery rules, the report forecasts a slow split by 2050: flagships keep sealed designs through exceptions, while budget phones turn modular.",
+      "tags": [
+        "right to repair",
+        "e-waste",
+        "product design",
+        "user agency"
+      ],
+      "text": "texts/mobile-phone-agency.md",
+      "original": "",
+      "words": 1620
+    },
+    {
       "id": "my-house-downstairs",
       "title": "My House Downstairs",
       "author": "Ng Kwok Ching",
