@@ -259,7 +259,7 @@ function md(src){
   let refs=false;
   return String(src).replace(/\r/g,"").split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
     let m;
-    if(m=b.match(/^(#{1,3})\s+(.*)$/)){const L=m[1].length;if(/^(references?|reference list|bibliography)$/i.test(m[2].trim()))refs=true;return `<h${L+2} class="h${L+1}">${inline(m[2])}</h${L+2}>`}
+    if(m=b.match(/^(#{1,4})\s+(.*)$/)){const L=m[1].length,c=["h2","h2","h3","h4"][L-1],t=c.slice(1)*1+1;if(/^(references?|reference list|bibliography)$/i.test(m[2].trim()))refs=true;return `<h${t} class="${c}">${inline(m[2])}</h${t}>`}
     if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure><img src="${esc(u)}" alt="${esc(m[1])}" loading="lazy" onerror="this.closest('figure').remove()">${m[1]?`<figcaption>${esc(m[1])}</figcaption>`:""}</figure>`:""}
     if(/^>\s?/.test(b))return `<blockquote>${b.split("\n").map(l=>inline(l.replace(/^>\s?/,""))).join("<br>")}</blockquote>`;
     if(/^[-*]\s/.test(b))return `<ul>${b.split("\n").map(l=>`<li>${inline(l.replace(/^[-*]\s/,""))}</li>`).join("")}</ul>`;
