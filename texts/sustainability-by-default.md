@@ -82,9 +82,31 @@ Sustainable technologies can provide important tools for decarbonisation and cli
 
 The future sustainability of cities will depend not only on the technologies they adopt, but also the systems of consumption, governance and inequality within. While technological integration offers significant opportunity for decarbonisation and climate resilience, its potential will remain limited if efficiency improvements merely reinforce lock-in. Ultimately, urban sustainability requires innovation to be accompanied by sufficiency, equitable distribution and systemic transformation to ensure cities do not simply become better at sustaining unsustainable development.
 
+## Appendices
+
 ![6.2 — Horizon Scan](images/sustainability-by-default/appendix-horizon-scan.jpg)
 
 ![6.3 — Causality Map](images/sustainability-by-default/appendix-causality-map.jpg)
+
+![6.4.1 — Signal Triangulation: Inequality](images/sustainability-by-default/appendix-triangulation-p18.jpg)
+
+![6.4.2 — Signal Triangulation: Business as ‘Usual’ (1 of 2)](images/sustainability-by-default/appendix-triangulation-p19.jpg)
+
+![6.4.2 — Business as ‘Usual’ (2 of 2)](images/sustainability-by-default/appendix-triangulation-p20.jpg)
+
+![6.4.3 — Signal Triangulation: Pretence of Progress (1 of 2)](images/sustainability-by-default/appendix-triangulation-p21.jpg)
+
+![6.4.3 — Pretence of Progress (2 of 2)](images/sustainability-by-default/appendix-triangulation-p22.jpg)
+
+![6.4.4 — Signal Triangulation: Generational Debt (1 of 2)](images/sustainability-by-default/appendix-triangulation-p23.jpg)
+
+![6.4.4 — Generational Debt (2 of 2)](images/sustainability-by-default/appendix-triangulation-p24.jpg)
+
+![6.4.5 — Signal Triangulation: Forced to Change (1 of 3)](images/sustainability-by-default/appendix-triangulation-p25.jpg)
+
+![6.4.5 — Forced to Change (2 of 3)](images/sustainability-by-default/appendix-triangulation-p26.jpg)
+
+![6.4.5 — Forced to Change (3 of 3)](images/sustainability-by-default/appendix-triangulation-p27.jpg)
 
 ---
 

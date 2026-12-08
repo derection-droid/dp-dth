@@ -100,6 +100,12 @@ These findings show that checking land conditions, choosing suitable ground trea
 
 By 2050, this approach could play a greater role in deciding where and how new settlements develop in Kalimantan. It could help identify which areas are suitable for construction, which need extra protection and which should remain undeveloped. However, this will depend on further research, enough funding, proper enforcement of regulations and the involvement of local communities.
 
+## Appendices
+
+![Appendix 1: STEEP Analysis (1 of 2)](images/land-readiness-kalimantan/appendix-steep-1.jpg)
+
+![Appendix 1: STEEP Analysis (2 of 2)](images/land-readiness-kalimantan/appendix-steep-2.jpg)
+
 ![Appendix 2: Horizon Scan](images/land-readiness-kalimantan/appendix-horizon-scan.jpg)
 
 ![Appendix 3: Signal Triangulation](images/land-readiness-kalimantan/appendix-signal-triangulation.jpg)

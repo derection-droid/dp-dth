@@ -89,6 +89,12 @@ These are two recommendations that stakeholders can offer to help temples transi
 
 Chinese temples in Singapore will not become irrelevant or get replaced by technology in 2050. Temples can keep dialect culture and religious heritage alive for future generations by balancing an interactive, educational outer zone with a traditional, screen-free inner sanctuary, and engaging younger generations.
 
+## Appendices
+
+![Appendix 1: STEEP Analysis (Social and Technological)](images/phygital-temple/appendix-steep-1.jpg)
+
+![Appendix 2: STEEP Analysis (Economical, Environmental and Political)](images/phygital-temple/appendix-steep-2.jpg)
+
 ![Appendix 3: Horizon Scanning](images/phygital-temple/appendix-horizon-scan.jpg)
 
 ![Appendix 4: Signal Triangulation](images/phygital-temple/appendix-signal-triangulation.jpg)

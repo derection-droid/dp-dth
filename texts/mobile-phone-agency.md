@@ -96,6 +96,8 @@ Legal interventions, while placing pressure on manufacturers to intensify the pr
 
 As the industry evolves, the future of user agency remains uncertain. While public expectations may shift, creating solutions requires longer periods of development. This relationship between technology design, environmental sustainability and legal interventions highlights the hurdles faced when balancing technological advancements and user agency erosion.
 
+## Appendices
+
 ![Appendix 2: Horizon Scan](images/mobile-phone-agency/appendix-horizon-scan.jpg)
 
 ![Appendix 3: Signal Triangulation](images/mobile-phone-agency/appendix-signal-triangulation.jpg)
