@@ -190,11 +190,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .body hr{border:0;border-top:1px solid var(--line);margin-top:3em;margin-bottom:3em}
 .body del{opacity:.55}.body a{overflow-wrap:anywhere;text-underline-offset:3px;text-decoration-thickness:1px}
 .body figure{margin:2.6em 0;text-align:center}
-.body figure img{display:block;margin:0 auto;max-width:100%;max-height:78vh;height:auto;border:1px solid var(--line);cursor:zoom-in;background:var(--soft)}
+.body figure img{display:block;margin:0 auto;max-width:100%;max-height:78vh;height:auto;border:1px solid var(--line);cursor:zoom-in;background:#fff}
 .body figcaption{max-width:42rem;margin:.8em auto 0;font:14px/1.5 "Inter Tight",system-ui,sans-serif;color:var(--mute);text-align:center}
 .body .refs{font-size:15px;line-height:1.6}
 .lb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;cursor:zoom-out}
-.lb.on{display:flex}.lb img{max-width:96vw;max-height:86vh;object-fit:contain}.lb p{color:#ddd;font:14px/1.5 "Inter Tight",sans-serif;max-width:80ch;text-align:center;margin:0}
+.lb.on{display:flex}.lb img{max-width:96vw;max-height:86vh;object-fit:contain;background:#fff;cursor:zoom-in}.lb.full{display:block;overflow:auto;padding:0}.lb.full img{max-width:none;max-height:none;cursor:zoom-out}.lb.full p,.lb.full .lbh{display:none}.lbh{color:#aaa;font:13px/1.4 "Inter Tight",sans-serif;margin:0}.lb p{color:#ddd;font:14px/1.5 "Inter Tight",sans-serif;max-width:80ch;text-align:center;margin:0}
 .secs{margin:18px 0;padding:0 0 0 20px;color:var(--mute)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
 .tags span{font-size:13px;padding:3px 10px;border:1px solid var(--ink);font-family:"Special Elite",monospace}
@@ -215,7 +215,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="reader" role="dialog" aria-modal="true" aria-label="Reader"></aside>
 <div class="toast" id="toast" role="status"></div>
-<div class="lb" id="lb" role="dialog" aria-label="Image viewer"><img alt=""><p></p></div>
+<div class="lb" id="lb" role="dialog" aria-label="Image viewer"><img alt=""><p></p><span class="lbh">Click the image for full size · click outside or press Esc to close</span></div>
 
 <script>
 {
@@ -313,8 +313,8 @@ document.addEventListener("click",async ev=>{
 });
 $("#scrim").addEventListener("click",closeAll);
 $("#reader").addEventListener("click",e=>{const i=e.target.closest(".body figure img");if(!i)return;const lb=$("#lb");lb.querySelector("img").src=i.src;lb.querySelector("img").alt=i.alt;lb.querySelector("p").textContent=i.alt||"";lb.classList.add("on")});
-$("#lb").addEventListener("click",()=>$("#lb").classList.remove("on"));
-document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if($("#lb").classList.contains("on")){$("#lb").classList.remove("on");return}if(document.body.classList.contains("open"))closeAll()});
+$("#lb").addEventListener("click",e=>{const lb=$("#lb");if(e.target.tagName==="IMG"){lb.classList.toggle("full");if(lb.classList.contains("full")){const i=e.target,r=i.naturalWidth/i.clientWidth||1;lb.scrollTo((e.offsetX*r)-innerWidth/2,(e.offsetY*r)-innerHeight/2)}return}lb.classList.remove("on","full")});
+document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if($("#lb").classList.contains("on")){$("#lb").classList.remove("on","full");return}if(document.body.classList.contains("open"))closeAll()});
 $("#deck").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click()});
 ["q","yr","sort"].forEach(id=>$("#"+id).addEventListener("input",renderIndex));
 window.addEventListener("hashchange",route);

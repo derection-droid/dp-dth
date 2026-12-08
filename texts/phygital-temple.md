@@ -12,7 +12,7 @@ Shifting youth mindset, secular governance and urban land constraints are causin
 
 ### 2.1 Historical Significance and the Urban Shift
 
-Early Chinese immigrants established temples (*miao*) as central communal hubs for religious worship, dialect clan meetings, provided social support and pooled funds to build local infrastructure and amenities. These spaces also helped to preserve culture and ancestral roots of different dialect groups in a new land (Koh et al., 2020). Traditional worship practices involved burning of offerings and incense, chanting dialect scriptures, asking for advice with fortune sticks and making donations (*xiang you qian*) to temples (Soh Chuah Meng Esmond, 2024).
+Early Chinese immigrants established temples (*miao*) as central communal hubs for religious worship and dialect clan meetings, where they provided social support and pooled funds to build local infrastructure and amenities. These spaces also helped to preserve culture and ancestral roots of different dialect groups in a new land (Koh et al., 2020). Traditional worship practices involved burning of offerings and incense, chanting dialect scriptures, asking for advice with fortune sticks and making donations (*xiang you qian*) to temples (Soh Chuah Meng Esmond, 2024).
 
 In the 1970s, urban redevelopment forced rural village shrines to relocate into modern HDB estates or merge into Combined Temples (*he-miao*) to manage land costs (Teo, 2015). Young Singaporeans also became disconnected with classic dialect prayers due to national policies prioritizing English and Mandarin which led to a drop in dialect fluency in the younger generations (National Heritage Board, n.d.). This shifted the temple experience from compulsory family obligations to cultural appreciation (Tang, 2023).
 
@@ -44,7 +44,7 @@ With limited urban space in Singapore, state land for religious use is leased by
 
 ![Fig. 7: Close-up photo of blind box vending machine (Source: Thomas, 2026).](images/phygital-temple/fig-7.jpg)
 
-To ease pressure from lease renewals, temples are sharing costs by co-locating to Combined Temples or renting commercial and industrial spaces under Urban Redevelopment Authority guidelines (Teo, 2015; URA, 2026c). Financially, online donation portals are set up and PayNow QR placards are placed along traditional cash donation boxes in temples (Tiong Bahru Qi Tian Gong Temple, 2024). The Sembawang God of Fortune Temple also introduced $4 auspicious charm blind boxes sold in vending machines to capture micro-donations from younger visitors (Thomas, 2026).
+To ease pressure from lease renewals, temples are sharing costs by co-locating to Combined Temples or renting commercial and industrial spaces under Urban Redevelopment Authority guidelines (Teo, 2015; URA, 2026c). Financially, online donation portals are set up and PayNow QR placards are placed alongside traditional cash donation boxes in temples (Tiong Bahru Qi Tian Gong Temple, 2024). The Sembawang God of Fortune Temple also introduced $4 auspicious charm blind boxes sold in vending machines to capture micro-donations from younger visitors (Thomas, 2026).
 
 ### 3.3 Driver 3: State Heritage Policy and Grants
 
@@ -95,7 +95,7 @@ Chinese temples in Singapore will not become irrelevant or get replaced by techn
 
 ![Appendix 2: STEEP Analysis (Economical, Environmental and Political)](images/phygital-temple/appendix-steep-2.jpg)
 
-![Appendix 3: Horizon Scanning](images/phygital-temple/appendix-horizon-scan.jpg)
+![Appendix 3: Horizon Scanning](images/phygital-temple/appendix-horizon-scan.png)
 
 ![Appendix 4: Signal Triangulation](images/phygital-temple/appendix-signal-triangulation.jpg)
 

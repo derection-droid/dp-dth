@@ -4,7 +4,7 @@
 
 I present my writing in a form of a poem, a birth piece from my personal experience lived through the shared spaces I encounter everyday. It is a space so deeply ingrained in my life, from childhood to adulthood, and yet the memories surrounding it cast a hazy shadow within me. It has always been there, and yet it occupies none of my mind at all. As I transition through the void decks to reach the destinations that actually mattered, I questioned myself: **‘Where has the liveliness of the void decks gone?’**
 
-As a designer, I observe, research, analyse and apply what I’ve learned about the shared void decks around us, and why the stark contrast of how this environment is so rooted yet insignificant to our lives. Are we still passing through our void decks, not staying, not leaving, and not interacting within it, but rather beyond it? How does this bring to my attention towards my practice as a design practitioner? The occasional whispers of conversation between uncles at the exercise corner resonate and remind us of what it used to be: Community.
+As a designer, I observe, research, analyse and apply what I’ve learned about the shared void decks around us, and the stark contrast of how this environment is so rooted yet insignificant to our lives. Are we still passing through our void decks, not staying, not leaving, and not interacting within it, but rather beyond it? How does this bring to my attention towards my practice as a design practitioner? The occasional whispers of conversation between uncles at the exercise corner resonate and remind us of what it used to be: Community.
 
 ![](images/my-house-downstairs/kc01-edited.png)
 
