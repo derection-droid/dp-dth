@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DP—DTH Living Records</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=Special+Elite&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <meta name="description" content="DP—DTH Living Records: a curated archive of student design writing — design manifestos, project reflections and Design Theory and History (DTH) essays from BA (Hons) Design Practice at NAFA, University of the Arts Singapore.">
 <meta name="keywords" content="design writing, design manifesto, design reflection, critical design writing, design theory and history, DTH, design practice, BA (Hons) Design Practice, NAFA, University of the Arts Singapore, UAS, Singapore design students, design education, student essays, spatial design, service design, experiential design, design research, design archive, design zine">
 <meta name="author" content="BA (Hons) Design Practice, NAFA-UAS">
@@ -168,17 +168,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <footer class="band" style="padding-block:24px"><div class="wrap"><span>© 2026 DP—DTH.ART · BA (Hons) Design Practice, NAFA-UAS</span><span>Writings remain the work of their authors.</span></div></footer>
 
 <style>
-.scrim{position:fixed;inset:0;background:rgba(8,10,30,.45);z-index:40;display:none}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--bg);z-index:41;overflow-y:auto;transform:translateX(100%);transition:transform .28s ease;box-shadow:-20px 0 50px -20px rgba(0,0,0,.4)}
+.scrim{position:fixed;inset:0;background:rgba(10,10,10,.55);z-index:92;display:none}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:75vw;background:var(--paper);z-index:93;overflow-y:auto;transform:translateX(100%);transition:transform .3s ease;box-shadow:-24px 0 60px -24px rgba(0,0,0,.55)}
+@media(max-width:1000px){.drawer{width:100%}}
 .open .scrim{display:block}.open .drawer.on{transform:none}
 .dh{position:sticky;top:0;background:var(--bg);border-bottom:3px solid var(--ink)!important;display:flex;gap:8px;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--line);z-index:2;flex-wrap:wrap}
 .dh .act{display:flex;gap:8px;flex-wrap:wrap}
-.db{padding:clamp(20px,4vw,44px)}
-.db h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,50px);line-height:1;margin:16px 0 12px}
-.db .by{color:var(--mute);font-family:"Special Elite",monospace}
-.lede{font-family:Newsreader,serif;font-size:20px;line-height:1.5;margin:24px 0;padding-left:18px;border-left:6px solid var(--ink);font-style:italic}
-.body p{margin:0 0 1em;max-width:38em;font-family:Newsreader,serif;font-size:19px;line-height:1.65}
-.body del{opacity:.6}.body a{overflow-wrap:anywhere}.body ul{max-width:38em;font-family:Newsreader,serif;font-size:18px}.body h3,.body h4,.body h5{max-width:38em}
+.db{padding:clamp(28px,5vw,72px) clamp(20px,5vw,72px) 96px}
+.db .hd{max-width:42rem;margin:0 auto 8px}
+.db h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,3.4vw,46px);line-height:1.04;letter-spacing:.005em;margin:18px 0 14px}
+.db .by{color:var(--mute);font:15px/1.5 "Inter Tight",system-ui,sans-serif}
+.lede{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:clamp(19px,1.1rem + .3vw,22px);line-height:1.6;color:var(--mute);margin:28px 0 8px;padding-left:20px;border-left:4px solid var(--ink)}
+.body{max-width:980px;margin:40px auto 0;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(18px,1rem + .3vw,20px);line-height:1.78;color:var(--ink);font-optical-sizing:auto;text-rendering:optimizeLegibility;hyphens:manual}
+.body>:not(figure){max-width:42rem;margin-left:auto;margin-right:auto}
+.body p{margin-top:0;margin-bottom:1.35em}
+.body .h2{font:600 clamp(23px,1.3rem + .5vw,28px)/1.25 "Inter Tight",system-ui,sans-serif;letter-spacing:-.01em;margin-top:2.4em;margin-bottom:.8em}
+.body .h3{font:600 21px/1.3 "Inter Tight",system-ui,sans-serif;margin-top:2em;margin-bottom:.6em}
+.body .h4{font:600 18px/1.35 "Inter Tight",system-ui,sans-serif;margin-top:1.8em;margin-bottom:.5em;color:var(--mute)}
+.body blockquote{font-style:italic;font-size:1.06em;line-height:1.7;margin-top:1.9em;margin-bottom:1.9em;padding-left:22px;border-left:3px solid var(--ink)}
+.body ul{padding-left:1.3em;margin-bottom:1.35em}.body li{margin-bottom:.55em}
+.body hr{border:0;border-top:1px solid var(--line);margin-top:3em;margin-bottom:3em}
+.body del{opacity:.55}.body a{overflow-wrap:anywhere;text-underline-offset:3px;text-decoration-thickness:1px}
+.body figure{margin:2.6em 0;text-align:center}
+.body figure img{display:block;margin:0 auto;max-width:100%;max-height:78vh;height:auto;border:1px solid var(--line);cursor:zoom-in;background:var(--soft)}
+.body figcaption{max-width:42rem;margin:.8em auto 0;font:14px/1.5 "Inter Tight",system-ui,sans-serif;color:var(--mute);text-align:center}
+.body .refs{font-size:15px;line-height:1.6}
+.lb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:96vw;max-height:86vh;object-fit:contain}.lb p{color:#ddd;font:14px/1.5 "Inter Tight",sans-serif;max-width:80ch;text-align:center;margin:0}
 .secs{margin:18px 0;padding:0 0 0 20px;color:var(--mute)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
 .tags span{font-size:13px;padding:3px 10px;border:1px solid var(--ink);font-family:"Special Elite",monospace}
@@ -199,6 +215,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="reader" role="dialog" aria-modal="true" aria-label="Reader"></aside>
 <div class="toast" id="toast" role="status"></div>
+<div class="lb" id="lb" role="dialog" aria-label="Image viewer"><img alt=""><p></p></div>
 
 <script>
 {
@@ -239,14 +256,15 @@ function renderIndex(){
 /* Small Markdown reader for texts/*.md: headings, quotes, lists, images, bold/italic, links, line breaks for poems */
 function inline(t){return esc(t).replace(/~~(.+?)~~/g,"<del>$1</del>").replace(/\*\*\*(.+?)\*\*\*/g,"<strong><em>$1</em></strong>").replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*(?!\s)(.+?)\*/g,"$1<em>$2</em>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2">$1</a>').replace(/(^|[^"'>=])(https:\/\/[^\s<]+[^\s<.,;)])/g,'$1<a href="$2">$2</a>')}
 function md(src){
+  let refs=false;
   return String(src).replace(/\r/g,"").split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean).map(b=>{
     let m;
-    if(m=b.match(/^(#{1,3})\s+(.*)$/))return `<h${m[1].length+2} class="zh" style="font-size:${[30,24,20][m[1].length-1]}px;margin:1.4em 0 .5em">${inline(m[2])}</h${m[1].length+2}>`;
-    if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure style="margin:1.4em 0"><img src="${esc(u)}" alt="${esc(m[1])}" loading="lazy" onerror="this.closest('figure').remove()" style="max-width:100%;filter:grayscale(1) contrast(1.1);border:1.5px solid var(--ink)">${m[1]?`<figcaption class="hint">${esc(m[1])}</figcaption>`:""}</figure>`:""}
-    if(/^>\s?/.test(b))return `<blockquote class="lede" style="margin:1.2em 0">${b.split("\n").map(l=>inline(l.replace(/^>\s?/,""))).join("<br>")}</blockquote>`;
+    if(m=b.match(/^(#{1,3})\s+(.*)$/)){const L=m[1].length;if(/^(references?|reference list|bibliography)$/i.test(m[2].trim()))refs=true;return `<h${L+2} class="h${L+1}">${inline(m[2])}</h${L+2}>`}
+    if(m=b.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/)){const u=safeUrl(m[2])||localPath(m[2]);return u?`<figure><img src="${esc(u)}" alt="${esc(m[1])}" loading="lazy" onerror="this.closest('figure').remove()">${m[1]?`<figcaption>${esc(m[1])}</figcaption>`:""}</figure>`:""}
+    if(/^>\s?/.test(b))return `<blockquote>${b.split("\n").map(l=>inline(l.replace(/^>\s?/,""))).join("<br>")}</blockquote>`;
     if(/^[-*]\s/.test(b))return `<ul>${b.split("\n").map(l=>`<li>${inline(l.replace(/^[-*]\s/,""))}</li>`).join("")}</ul>`;
-    if(/^---+$/.test(b))return `<hr style="border:0;border-top:1px dashed var(--line);margin:2em 0">`;
-    return `<p>${b.split("\n").map(inline).join("<br>")}</p>`;
+    if(/^---+$/.test(b))return `<hr>`;
+    return `<p${refs?' class="refs"':""}>${b.split("\n").map(inline).join("<br>")}</p>`;
   }).join("");
 }
 async function loadText(w){
@@ -260,8 +278,8 @@ async function renderReader(){
   if(!w){closeAll();return}
   const url=safeUrl(w.original);
   el.innerHTML=`<div class="dh"><button class="btn" data-close>← Back to index</button><div class="act"><button class="btn" id="share">Copy share link</button></div></div>
-  <article class="db"><span class="stamp">${esc(w.mode)}</span><h2>${esc(w.title)}</h2><div class="by">${esc(w.author)} · ${esc(fmt(w.date))}${w.form?" · "+esc(w.form):""}${w.words?" · ~"+esc(w.words)+" words":""}</div>
-  <div class="lede">${esc(w.summary)}</div>
+  <article class="db"><header class="hd"><span class="stamp">${esc(w.mode)}</span><h2>${esc(w.title)}</h2><div class="by">${esc(w.author)} · ${esc(fmt(w.date))}${w.form?" · "+esc(w.form):""}${w.words?" · about "+esc(Math.max(1,Math.round(w.words/230)))+" min read":""}</div>
+  <div class="lede">${esc(w.summary)}</div></header>
   <div class="body" id="fullText">${w.text?'<p class="hint">Loading the full text…</p>':""}</div>
   ${(w.sections||[]).length&&!w.text?`<div class="hint">Structure</div><ol class="secs">${w.sections.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:""}
   ${url?`<a class="orig" href="${esc(url)}">${w.text?"View original post":"Read the full piece"} ↗</a>`:""}
@@ -294,7 +312,9 @@ document.addEventListener("click",async ev=>{
     try{await navigator.clipboard.writeText(`${w?w.title+" — "+w.author+"\n":""}${link}`);toast("Link copied — paste it to your cohort.")}catch(e){toast(link)}return}
 });
 $("#scrim").addEventListener("click",closeAll);
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("open"))closeAll()});
+$("#reader").addEventListener("click",e=>{const i=e.target.closest(".body figure img");if(!i)return;const lb=$("#lb");lb.querySelector("img").src=i.src;lb.querySelector("img").alt=i.alt;lb.querySelector("p").textContent=i.alt||"";lb.classList.add("on")});
+$("#lb").addEventListener("click",()=>$("#lb").classList.remove("on"));
+document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if($("#lb").classList.contains("on")){$("#lb").classList.remove("on");return}if(document.body.classList.contains("open"))closeAll()});
 $("#deck").addEventListener("keydown",e=>{if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click()});
 ["q","yr","sort"].forEach(id=>$("#"+id).addEventListener("input",renderIndex));
 window.addEventListener("hashchange",route);
